@@ -1,7 +1,7 @@
 Bienvenue sur le wiki !  
 Ce guide explique les bases de Markdown, le langage utilisé pour écrire et mettre en forme les pages de ce wiki.   
   
-# 📝 Saut de ligne
+# Saut de ligne
 Ajouter deux espaces en fin de ligne pour créer un saut de ligne
 > `Cette ligne contient un saut de ligne  `  
 > `Alors que celle-ci pas...` 
@@ -12,7 +12,7 @@ Cette ligne contient un saut de ligne
 Alors que celle-ci pas...
  et ça se voit!  
   
-# 📝 Titres
+# Titres
   
 Utilise # pour créer des titres de différents niveaux :  
   
@@ -26,7 +26,7 @@ Résultat :
 ## Titre 2
 ### Titre 3
   
-# 🔤 Texte
+# Texte
   
 > `**texte en gras**`  
 > `*texte en italique*`  
@@ -38,7 +38,7 @@ Résultat:
 *texte en italique*  
 ~~texte barré~~  
   
-# 📋 Listes
+# Listes
 ## Liste à puces
 > `- Élément 1`  
 > `- Élément 2`  
@@ -61,7 +61,7 @@ Résultat :
 2. Deuxième
 3. Troisième
   
-# ✅ Cases à cocher
+# Cases à cocher
 > `- [x] Tâche terminée`  
 > `- [ ] Tâche en attente`  
   
@@ -70,7 +70,7 @@ Résultat :
 - [x] Tâche terminée
 - [ ] Tâche en attente
   
-# 🔗 Liens et Images
+# Liens et Images
 ## Lien
 > `[Texte du lien](https://example.com)`  
   
@@ -84,7 +84,7 @@ Lien
 Résultat :  
 ![Texte alternatif](https://cdn.futura-sciences.com/cdn-cgi/image/width=1024,quality=60,format=auto/sources/images/dossier/773/01-intro-773.jpg)
   
-# 📦 Code
+# Code
 ## Code en ligne
 > `Voici du `code` dans une phrase.`  
   
@@ -103,7 +103,7 @@ def salut():
     print("Bonjour !")
 ```
   
-# 📊 Tableaux
+# Tableaux
 > `| Colonne 1 | Colonne 2 |`  
 > `|-----------|-----------|`  
 > `| Ligne 1   | Texte 1   |`  
