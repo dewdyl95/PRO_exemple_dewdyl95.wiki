@@ -1,9 +1,6 @@
 # CR #01 - Réunion de cadrage
 Section rédigée sur base de la [demande #3: Cadrage avec l'équipe](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/3)  
   
-Les spécifications de la réunion de cadrage
-
-
 # CR #02 - Soutenance de Proposition Commerciale
 Section rédigée sur base de la [demande #7: Sout. Proposition Commerciale](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/7)
 
