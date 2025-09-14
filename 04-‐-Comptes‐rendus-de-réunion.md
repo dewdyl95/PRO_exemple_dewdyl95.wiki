@@ -6,7 +6,7 @@ Les spécifications de la réunion de cadrage
 
 ***
 # CR #02 - Soutenance de Proposition Commerciale
-Section rédigée sur base de la [Demande #7: Sout. Proposition Commerciale](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/7)
+Section rédigée sur base de la Demande #7: Sout. Proposition Commerciale
 
 ***
 # CR #03 - Meeting Sprint 1
