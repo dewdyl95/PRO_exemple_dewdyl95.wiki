@@ -25,10 +25,10 @@ Section rédigée sur base de la [demande #26: Création de la page Contact](htt
 Conformément au cahier des charges Contenu Page Contact 
 # Configuration des articles
 ## Configuration des Articles Recettes
-Section rédigée sur base de la [demande #27: Création d'un article-type de Recette](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/27), [demande #: Encodage des articles Recette et Actualité](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/29) et [demande #31: Optimisation SEO](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/31)  
+Section rédigée sur base de la [demande #27: Création d'un article-type de Recette](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/27), [demande #29: Encodage des articles Recette et Actualité](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/29) et [demande #31: Optimisation SEO](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/31)  
 Conformément au cahier des charges PRO 1 - Contenu des recettes 
 ## Configuration des Articles Actualités
-Section rédigée sur base de la [demande #28: Création d'un article-type d'Actualité](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/28), [demande #: Encodage des articles Recette et Actualité](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/29) et [demande #31: Optimisation SEO](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/31)  
+Section rédigée sur base de la [demande #28: Création d'un article-type d'Actualité](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/28), [demande #29: Encodage des articles Recette et Actualité](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/29) et [demande #31: Optimisation SEO](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/31)  
 Conformément au cahier des charges PRO 1 - Contenu des actualités 
 # Internationalisation
 Section rédigée sur base de la [demande #30: Internationalisation](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/30)  
