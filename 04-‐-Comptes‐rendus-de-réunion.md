@@ -1,6 +1,6 @@
 # CR #01 - Réunion de cadrage
 Section rédigée sur base de la demande SCRUM-XX: Cadrage avec l'équipe
-Section rédigée sur base de la demande #7: Sout. Proposition Commerciale
+Section rédigée sur base de la demande [#7](https://github.com/dewdyl95/PRO_exemple_dewdyl95/issues/7): Sout. Proposition Commerciale
 # CR #03 - Meeting Sprint 1
 Section rédigée sur base de la demande SCRUM-XX: Meeting Sprint 1
 # CR #04 - Meeting Sprint 2
